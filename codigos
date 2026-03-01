@@ -1,0 +1,29 @@
+void main() {
+  
+  //Estrutura de repetição
+  
+ int numero = 3;
+  switch(numero){
+    case 0:
+      print("ZERO");
+      break;
+    case 1:
+      print("UM");
+      break;
+    case 2:
+      print("DOIS");
+      break;
+    case 3:
+      print("TRES");
+      break;
+}
+  for(int i =1; i <=10;i++){
+    print(i * 2);
+  }
+  
+  int contador = 10;
+  while(contador != 1){
+    contador = contador -1;
+    print('Loop -> $contador');
+  }
+}
